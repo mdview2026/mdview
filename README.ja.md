@@ -29,8 +29,8 @@
 `.md` ファイルを開くとき、その大半はただ**読みたいだけ**——README、メモ、AI が生成した回答。そのためにフル機能のエディターを起動するのは大げさです。mdview ならウェブページのように一瞬で開き、編集が必要になったときは `F2` で同じウィンドウ内で Obsidian スタイルの WYSIWYG 編集ができます——他のアプリへ切り替える必要はありません。
 
 <p align="center">
-  <a href="https://youtu.be/3tiFsRD2RRI" title="mdview — Open Markdown files like a web page">
-    <img src="https://i.ytimg.com/vi/3tiFsRD2RRI/maxresdefault.jpg" alt="mdview デモ動画 — .md ファイルをダブルクリックするだけでウェブページのように読めます" width="640">
+  <a href="https://youtu.be/9snz7Lhyokg" title="mdview — Open Markdown files like a web page">
+    <img src="https://i.ytimg.com/vi/9snz7Lhyokg/maxresdefault.jpg" alt="mdview デモ動画 — .md ファイルをダブルクリックするだけでウェブページのように読めます" width="640">
   </a>
 </p>
 

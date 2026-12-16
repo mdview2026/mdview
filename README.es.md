@@ -29,8 +29,8 @@
 La mayoría de las veces que abres un archivo `.md`, solo quieres **leerlo** — un README, unas notas, una respuesta generada por IA. Arrancar un editor completo para eso es matar moscas a cañonazos. mdview lo abre al instante como una página web, y cuando sí necesitas editar, `F2` te da WYSIWYG estilo Obsidian dentro de la misma ventana — sin cambiar a otra aplicación.
 
 <p align="center">
-  <a href="https://youtu.be/3tiFsRD2RRI" title="mdview — Open Markdown files like a web page">
-    <img src="https://i.ytimg.com/vi/3tiFsRD2RRI/maxresdefault.jpg" alt="Vídeo de demostración de mdview — doble clic en cualquier archivo .md y léelo como una página web" width="640">
+  <a href="https://youtu.be/9snz7Lhyokg" title="mdview — Open Markdown files like a web page">
+    <img src="https://i.ytimg.com/vi/9snz7Lhyokg/maxresdefault.jpg" alt="Vídeo de demostración de mdview — doble clic en cualquier archivo .md y léelo como una página web" width="640">
   </a>
 </p>
 
