@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.mdview.top/">Site web</a> ·
+  <a href="https://www.mdpeek.net/">Site web</a> ·
   <a href="https://github.com/mdview2026/mdview/releases/latest">Télécharger</a> ·
-  <a href="https://www.mdview.top/changelog.html">Nouveautés</a> ·
-  <a href="https://www.mdview.top/blog/">Blog</a> ·
+  <a href="https://www.mdpeek.net/changelog.html">Nouveautés</a> ·
+  <a href="https://www.mdpeek.net/blog/">Blog</a> ·
   <a href="docs/facts.md">Docs</a>
 </p>
 
@@ -23,6 +23,8 @@
   <a href="README.es.md">Español</a> ·
   <a href="README.fr.md">Français</a>
 </p>
+
+> **Remarque :** L'édition internationale de **mdview** a été renommée **mdpeek**. Son site officiel est désormais [mdpeek.net](https://www.mdpeek.net).
 
 ---
 
@@ -52,8 +54,8 @@ La plupart du temps, quand vous ouvrez un fichier `.md`, vous voulez juste le **
 |---|---|---|
 | Windows 10/11 | [mdview-setup-en-latest.exe](https://github.com/mdview2026/mdview/releases/latest/download/mdview-setup-en-latest.exe) | [mdview-setup-pro-en-latest.exe](https://github.com/mdview2026/mdview/releases/latest/download/mdview-setup-pro-en-latest.exe) |
 | macOS 11+ | [mdview-macos-en-latest.dmg](https://github.com/mdview2026/mdview/releases/latest/download/mdview-macos-en-latest.dmg) | [mdview-macos-pro-en-latest.dmg](https://github.com/mdview2026/mdview/releases/latest/download/mdview-macos-pro-en-latest.dmg) |
-| Linux x86_64 | [mdview-linux-en-latest.tar.gz](https://www.mdview.top/download/mdview-linux-en-latest.tar.gz) | [mdview-linux-pro-en-latest.tar.gz](https://www.mdview.top/download/mdview-linux-pro-en-latest.tar.gz) |
-| Android 7.0+ | [mdview.apk](https://www.mdview.top/download/mdview.apk) | — |
+| Linux x86_64 | [mdview-linux-en-latest.tar.gz](https://www.mdpeek.net/download/mdview-linux-en-latest.tar.gz) | [mdview-linux-pro-en-latest.tar.gz](https://www.mdpeek.net/download/mdview-linux-pro-en-latest.tar.gz) |
+| Android 7.0+ | [mdview.apk](https://www.mdpeek.net/download/mdview.apk) | — |
 
 Les deux éditions sont le même produit et s'écrasent mutuellement à l'installation — changez quand vous voulez. Android n'existe qu'en édition Community.
 
@@ -267,4 +269,4 @@ Windows 10/11 avec le runtime WebView2 (préinstallé sur Windows 11 et la plupa
 
 ## Contact
 
-Questions, rapports de bugs, licences ou toute autre demande : **support@mdview.top**
+Questions, rapports de bugs, licences ou toute autre demande : **support@mdpeek.net**

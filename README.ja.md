@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.mdview.top/">公式サイト</a> ·
+  <a href="https://www.mdpeek.net/">公式サイト</a> ·
   <a href="https://github.com/mdview2026/mdview/releases/latest">ダウンロード</a> ·
-  <a href="https://www.mdview.top/changelog.html">更新履歴</a> ·
-  <a href="https://www.mdview.top/blog/">ブログ</a> ·
+  <a href="https://www.mdpeek.net/changelog.html">更新履歴</a> ·
+  <a href="https://www.mdpeek.net/blog/">ブログ</a> ·
   <a href="docs/facts.md">ドキュメント</a>
 </p>
 
@@ -23,6 +23,8 @@
   <a href="README.es.md">Español</a> ·
   <a href="README.fr.md">Français</a>
 </p>
+
+> **お知らせ:** **mdview** の国際版は **mdpeek** に改称されました。公式サイトは [mdpeek.net](https://www.mdpeek.net) です。
 
 ---
 
@@ -52,8 +54,8 @@
 |---|---|---|
 | Windows 10/11 | [mdview-setup-en-latest.exe](https://github.com/mdview2026/mdview/releases/latest/download/mdview-setup-en-latest.exe) | [mdview-setup-pro-en-latest.exe](https://github.com/mdview2026/mdview/releases/latest/download/mdview-setup-pro-en-latest.exe) |
 | macOS 11+ | [mdview-macos-en-latest.dmg](https://github.com/mdview2026/mdview/releases/latest/download/mdview-macos-en-latest.dmg) | [mdview-macos-pro-en-latest.dmg](https://github.com/mdview2026/mdview/releases/latest/download/mdview-macos-pro-en-latest.dmg) |
-| Linux x86_64 | [mdview-linux-en-latest.tar.gz](https://www.mdview.top/download/mdview-linux-en-latest.tar.gz) | [mdview-linux-pro-en-latest.tar.gz](https://www.mdview.top/download/mdview-linux-pro-en-latest.tar.gz) |
-| Android 7.0+ | [mdview.apk](https://www.mdview.top/download/mdview.apk) | — |
+| Linux x86_64 | [mdview-linux-en-latest.tar.gz](https://www.mdpeek.net/download/mdview-linux-en-latest.tar.gz) | [mdview-linux-pro-en-latest.tar.gz](https://www.mdpeek.net/download/mdview-linux-pro-en-latest.tar.gz) |
+| Android 7.0+ | [mdview.apk](https://www.mdpeek.net/download/mdview.apk) | — |
 
 両エディションは同じ製品で、インストール時に相互に上書きされます——いつでも切り替え可能。Android は Community のみです。
 
@@ -267,4 +269,4 @@ Windows 10/11(WebView2 ランタイム。Windows 11 とほとんどの Windows 1
 
 ## お問い合わせ
 
-ご質問、不具合の報告、ライセンスや購入についてなど:**support@mdview.top**
+ご質問、不具合の報告、ライセンスや購入についてなど:**support@mdpeek.net**

@@ -18,8 +18,8 @@ When mdview opens a file, it starts an HTTP server **bound to localhost** and re
 
 ## The complete list of network behavior
 
-1. **Update check.** mdview periodically checks a version file (`api/latest.json`) to tell you when a new release is available. It downloads nothing without your action. The check goes to `mdview-web-en.pages.dev` / `www.mdview.top`; GitHub (`github.com`) serves release downloads.
-2. **Anonymous startup report (`api.mdview.top`).** One small POST at launch containing an anonymous device id, open counter, and build edition — used for license verification and aggregate usage stats. It contains **no file contents, no file names, no file paths, and no personal data**. If the request fails, times out, or the machine is offline, mdview silently continues — features never lock up because a report didn't arrive.
+1. **Update check.** mdview periodically checks a version file (`api/latest.json`) to tell you when a new release is available. It downloads nothing without your action. The check goes to `mdview-web-en.pages.dev` / `www.mdpeek.net`; GitHub (`github.com`) serves release downloads.
+2. **Anonymous startup report (`api.mdpeek.net`).** One small POST at launch containing an anonymous device id, open counter, and build edition — used for license verification and aggregate usage stats. It contains **no file contents, no file names, no file paths, and no personal data**. If the request fails, times out, or the machine is offline, mdview silently continues — features never lock up because a report didn't arrive.
 3. **Pro purchase.** Only when you choose to buy: payment goes through Gumroad (card / PayPal).
 4. **User-initiated feedback.** Only when you submit something from the in-app feedback form, including attachments you explicitly attach.
 5. **Pro rendering engines (Mermaid / KaTeX).** Downloaded once on first use, then cached — after that they work fully offline.
@@ -42,4 +42,4 @@ mdview stores a small config file (theme, window size, reading positions, favori
 
 - [mdview facts: installer size, startup time, platform support](facts.md)
 - [How to open .md files on Windows and macOS](open-md-files.md)
-- [Privacy policy (Pro edition)](https://www.mdview.top/privacy.html)
+- [Privacy policy (Pro edition)](https://www.mdpeek.net/privacy.html)

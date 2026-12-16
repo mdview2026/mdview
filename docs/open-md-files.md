@@ -2,7 +2,7 @@
 
 A `.md` file is a Markdown document — plain text with lightweight formatting symbols (`#` headings, `-` lists, `` `code` ``). READMEs, AI-generated answers, technical notes and changelogs are commonly written in Markdown. Open one in Notepad and you see the raw symbols; you need a **Markdown viewer** to see the rendered page — headings, tables, code highlighting, the works.
 
-This guide compares the three common ways to open `.md` files, then shows how [mdview](https://www.mdview.top/) — a 2 MB viewer, not a 200 MB editor — makes "double-click and read" the default behavior.
+This guide compares the three common ways to open `.md` files, then shows how [mdview](https://www.mdpeek.net/) — a 2 MB viewer, not a 200 MB editor — makes "double-click and read" the default behavior.
 
 ## Three ways to open a .md file
 
@@ -17,7 +17,7 @@ Editors are great when you're *writing*. For the 90% of times you just want to *
 
 ## Set .md files to open with mdview (one-time)
 
-1. **Download and run the installer** from the [latest release](https://github.com/mdview2026/mdview/releases/latest) — or the [download page](https://www.mdview.top/download.html).
+1. **Download and run the installer** from the [latest release](https://github.com/mdview2026/mdview/releases/latest) — or the [download page](https://www.mdpeek.net/download.html).
 2. The installer **automatically associates `.md`** (and `.markdown`) files with mdview. No configuration needed.
 3. Double-click any `.md` file — it opens rendered like a webpage, in under a second.
 
@@ -71,7 +71,7 @@ The file is likely saved in GBK/GB18030 instead of UTF-8. mdview has a built-in 
 
 ## Further reading
 
-- [How to Open .md Files on Windows? 3 Methods Compared](https://www.mdview.top/blog/how-to-open-md-file.html)
-- [Why Does My .md File Show Only # Symbols?](https://www.mdview.top/blog/md-file-shows-symbols.html)
+- [How to Open .md Files on Windows? 3 Methods Compared](https://www.mdpeek.net/blog/how-to-open-md-file.html)
+- [Why Does My .md File Show Only # Symbols?](https://www.mdpeek.net/blog/md-file-shows-symbols.html)
 - [mdview facts: installer size, startup time, platform support](facts.md)
 - [Privacy: network behavior and offline verification](privacy-network.md)

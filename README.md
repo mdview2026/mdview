@@ -10,10 +10,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.mdview.top/">Website</a> ·
+  <a href="https://www.mdpeek.net/">Website</a> ·
   <a href="https://github.com/mdview2026/mdview/releases/latest">Download</a> ·
-  <a href="https://www.mdview.top/changelog.html">Changelog</a> ·
-  <a href="https://www.mdview.top/blog/">Blog</a> ·
+  <a href="https://www.mdpeek.net/changelog.html">Changelog</a> ·
+  <a href="https://www.mdpeek.net/blog/">Blog</a> ·
   <a href="docs/facts.md">Docs</a>
 </p>
 
@@ -23,6 +23,8 @@
   <a href="README.es.md">Español</a> ·
   <a href="README.fr.md">Français</a>
 </p>
+
+> **Note:** The international edition of **mdview** has been renamed to **mdpeek**. Its official website is now [mdpeek.net](https://www.mdpeek.net).
 
 ---
 
@@ -52,8 +54,8 @@ Most of the time you open a `.md` file, you just want to **read** it — a READM
 |---|---|---|
 | Windows 10/11 | [mdview-setup-en-latest.exe](https://github.com/mdview2026/mdview/releases/latest/download/mdview-setup-en-latest.exe) | [mdview-setup-pro-en-latest.exe](https://github.com/mdview2026/mdview/releases/latest/download/mdview-setup-pro-en-latest.exe) |
 | macOS 11+ | [mdview-macos-en-latest.dmg](https://github.com/mdview2026/mdview/releases/latest/download/mdview-macos-en-latest.dmg) | [mdview-macos-pro-en-latest.dmg](https://github.com/mdview2026/mdview/releases/latest/download/mdview-macos-pro-en-latest.dmg) |
-| Linux x86_64 | [mdview-linux-en-latest.tar.gz](https://www.mdview.top/download/mdview-linux-en-latest.tar.gz) | [mdview-linux-pro-en-latest.tar.gz](https://www.mdview.top/download/mdview-linux-pro-en-latest.tar.gz) |
-| Android 7.0+ | [mdview.apk](https://www.mdview.top/download/mdview.apk) | — |
+| Linux x86_64 | [mdview-linux-en-latest.tar.gz](https://www.mdpeek.net/download/mdview-linux-en-latest.tar.gz) | [mdview-linux-pro-en-latest.tar.gz](https://www.mdpeek.net/download/mdview-linux-pro-en-latest.tar.gz) |
+| Android 7.0+ | [mdview.apk](https://www.mdpeek.net/download/mdview.apk) | — |
 
 Both editions are the same product and overwrite each other on install — switch anytime. Android is Community only.
 
@@ -267,4 +269,4 @@ Windows 10/11 with the WebView2 runtime (preinstalled on Windows 11 and most Win
 
 ## Contact
 
-Questions, bug reports, licensing or anything else: **support@mdview.top**
+Questions, bug reports, licensing or anything else: **support@mdpeek.net**

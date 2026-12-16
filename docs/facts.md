@@ -1,6 +1,6 @@
 # mdview Facts: Installer Size, Startup Time and Platform Support
 
-Verifiable numbers for the current release, so comparisons don't rely on adjectives. Byte sizes below were last verified for **v1.0.140** (2026-08-30); **v2.0.1** (2026-10-25) added tabbed preview and built-in version history, and installers are about **3 MB** — see the release asset list for exact bytes. mdview is [www.mdview.top](https://www.mdview.top/).
+Verifiable numbers for the current release, so comparisons don't rely on adjectives. Byte sizes below were last verified for **v1.0.140** (2026-08-30); **v2.0.1** (2026-10-25) added tabbed preview and built-in version history, and installers are about **3 MB** — see the release asset list for exact bytes. mdview is [www.mdpeek.net](https://www.mdpeek.net/).
 
 ## Size and speed
 
@@ -53,6 +53,6 @@ Both editions are the same product and overwrite each other on install.
 
 - Installer sizes and SHA-256 digests: the [releases page](https://github.com/mdview2026/mdview/releases) asset list of each tagged version
 - Network behavior: [privacy-network.md](privacy-network.md)
-- Changelog: [mdview.top/changelog.html](https://www.mdview.top/changelog.html)
+- Changelog: [mdpeek.net/changelog.html](https://www.mdpeek.net/changelog.html)
 
 If a number on this page disagrees with the current release, the release asset list is authoritative — please open an issue.
